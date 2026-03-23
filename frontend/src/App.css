@@ -1,0 +1,135 @@
+/* Reset */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* Background */
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(90deg,#69c9b7,#7ea0c6);
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+}
+
+/* Main container */
+
+.App{
+  text-align:center;
+  width:100%;
+  max-width:700px;
+  margin-top:60px;
+}
+
+/* Title */
+
+h1{
+  font-size:48px;
+  color:#2c2c2c;
+  margin-bottom:30px;
+}
+
+/* Navbar */
+
+nav{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+
+  background:white;
+  padding:15px 35px;
+  border-radius:35px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.15);
+
+  margin-bottom:40px;
+}
+
+/* Navbar links */
+
+nav a{
+  text-decoration:none;
+  font-weight:bold;
+  color:#4a6cf7;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#1d3ed8;
+}
+
+/* Book list container */
+
+.book-list-container{
+  width:100%;
+  text-align:center;
+}
+
+/* Book heading */
+
+.book-heading{
+  color:white;
+  margin-bottom:20px;
+}
+
+/* Book cards */
+
+.book-card{
+  padding:12px;
+  margin:12px auto;
+  border-bottom:1px solid rgba(255,255,255,0.5);
+  color:white;
+  width:80%;
+}
+
+/* Book title */
+
+.book-title{
+  font-weight:bold;
+  color:white;
+}
+
+/* Empty message */
+
+.empty-library{
+  color:white;
+}
+
+/* Forms */
+
+form{
+  margin-top:20px;
+}
+
+/* Inputs */
+
+input{
+  padding:12px;
+  border:none;
+  border-radius:25px;
+  margin:10px;
+  width:240px;
+  outline:none;
+}
+
+/* Buttons */
+
+button{
+  padding:10px 22px;
+  border:none;
+  border-radius:25px;
+  background:#4a6cf7;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#2f4ed8;
+}
